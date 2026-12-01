@@ -41,3 +41,11 @@ languages/*.mo
 languages/*.json
 languages/*.l10n.php
 languages/*.po~
+
+# Session notes and agent config never ship.
+/HANDOFF.md
+/CLAUDE.md
+/AGENTS.md
+/.claude
+/.agents
+/.cursor

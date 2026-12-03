@@ -1,6 +1,6 @@
 === Customs - EU Import Duty for WooCommerce ===
 Contributors: motylanogha
-Tags: woocommerce, import duty, customs, eu, checkout
+Tags: import duty, customs duty, customs, ioss, eu
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1

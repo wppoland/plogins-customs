@@ -49,3 +49,4 @@ languages/*.po~
 /.claude
 /.agents
 /.cursor
+/woo

@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: Plugins - Customs &#8211; EU Import Duty for WooCommerce "
 "- Stable (latest release)\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/plogins-customs\n"
-"POT-Creation-Date: 2026-10-31T12:20:02+00:00\n"
+"POT-Creation-Date: 2026-12-04T13:46:47+00:00\n"
 "PO-Revision-Date: 2026-07-15 08:46:52+0000\n"
 "Language: pl\n"
 "MIME-Version: 1.0\n"
@@ -358,6 +358,12 @@ msgstr ""
 #: src/Service/Texts.php:34
 msgid "EU import duty (estimate)"
 msgstr "Cło importowe UE (szacunek)"
+
+#. translators: %s: link to the privacy notice
+#: src/Admin/Settings.php:496
+#, php-format
+msgid "What this plugin stores and sends is described at %s."
+msgstr ""
 
 #~ msgid ""
 #~ "Where parcels ship from. The duty only applies when this is outside the "

@@ -4,7 +4,7 @@ Tags: import duty, customs duty, customs, ioss, eu
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 1.3.3
+Stable tag: 1.3.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -98,6 +98,9 @@ Customs stores its settings, your product customs data and the duty estimate of 
 Full details: [plogins.com/plogins-customs/privacy/](https://plogins.com/plogins-customs/privacy/)
 
 == Changelog ==
+
+= 1.3.4 =
+* Tested with WooCommerce 11.3.
 
 = 1.3.3 =
 * Fixed: an order whose product was later deleted no longer stops the order edit screen with a critical error. The customs line uses the order item name.

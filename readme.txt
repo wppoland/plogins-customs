@@ -91,6 +91,12 @@ Yes. This plugin is compatible with WordPress Multisite. Network activate it or 
 2. The EU Import Duty settings under WooCommerce: per-line amount, threshold, origin country and how tariff lines are counted.
 3. The same duty line in the cart on mobile.
 
+== Privacy ==
+
+Customs stores its settings, your product customs data and the duty estimate of each order in your WordPress database; it reads the order's recipient details only to build the commercial invoice and carrier CSV for the admin, and sends nothing off-site.
+
+Full details: [plogins.com/plogins-customs/privacy/](https://plogins.com/plogins-customs/privacy/)
+
 == Changelog ==
 
 = 1.3.3 =
